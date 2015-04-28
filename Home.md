@@ -40,7 +40,7 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
     1. `mkvirtualenv -p /usr/local/bin/python bigdata` will use the brew installed python
     2. `mkvirtualenv -p /usr/local/bin/python3 bigdata` will use the brew installed python3
   4. `lssitepackages`
-  5. `mkvirtualenv pygames`
+  5. `mkvirtualenv -p /usr/local/bin/python pygames279`
   6. `ls $WORKON_HOME`
   7. `workon bigdata`
   8. If needed, you can turn it off with `deactivate`.
@@ -53,6 +53,11 @@ You can update to the latest rev with `git clone https://github.com/git/git`.
 
 ## Pygame
 When creating the virtualenv, use the -p option to set the correct version of Python.
+
+* brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
+* workon pygames279
+* pip install -U mercurial
+* sudo pip install hg+http://bitbucket.org/pygame/pygame
 
 ```
 Robin:python(0) mikec$ python
