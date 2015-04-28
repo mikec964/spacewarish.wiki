@@ -10,10 +10,14 @@ And a good guide to Python:
 http://docs.python-guide.org/en/latest/
 
 ## Brew
-* http://docs.python-guide.org/en/latest/starting/install/osx/
+Homebrew is a package manager.
+  * http://docs.python-guide.org/en/latest/starting/install/osx/
   * Make yourself an Admin for the Brew install command
   * This installs pip for you
   * Also use `brew install python3`
+  * `brew list` to see packages
+  * `brew update` to update brew and its formulae
+  * `brew upgrade` to upgrade all packages, `brew upgrade $FORMULA` to upgrade a specific formula
 
 ## Virtualenv
 [Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
@@ -39,3 +43,8 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
   7. `workon bigdata`
   8. If needed, you can turn it off with `deactivate`.
   9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
+
+## Git
+You can download git from http://git-scm.com/downloads.
+
+You can update to the latest rev with `git clone https://github.com/git/git`.
