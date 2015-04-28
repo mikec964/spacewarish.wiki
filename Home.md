@@ -1,10 +1,10 @@
 # Welcome to the spacewarish wiki!
 
 Let's start with setting up our programming environment. The major features are:
-* brew: installs packages
-* virtualenv: manages different groups of packages
-* git: version control
-* pygame
+* [brew](#brew): installs packages
+* [virtualenv](#virtualenv): manages different groups of python modules
+* [git](#git): version control
+* [pygame](#pygame)
 
 And a good guide to Python:
 http://docs.python-guide.org/en/latest/
