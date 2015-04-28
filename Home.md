@@ -48,3 +48,24 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
 You can download git from http://git-scm.com/downloads.
 
 You can update to the latest rev with `git clone https://github.com/git/git`.
+
+## Pygame
+How do I get the right version of Python inside the pygames virtualenv?
+```
+Robin:python(0) mikec$ python
+Python 2.7.9 (default, Apr 27 2015, 22:36:23) 
+[GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pygame
+>>> 
+Robin:python(0) mikec$ workon pygames
+(pygames)Robin:python(0) mikec$ python
+Python 2.7.1 (r271:86832, Jul 31 2011, 19:30:53) 
+[GCC 4.2.1 (Based on Apple Inc. build 5658) (LLVM build 2335.15.00)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pygame
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: No module named pygame
+>>> ^D
+```
