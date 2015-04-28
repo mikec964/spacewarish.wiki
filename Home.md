@@ -37,6 +37,8 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
   1. Check out the instructions for [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
   2. And some [usage tips with autoenv](http://www.sitepoint.com/virtual-environments-python-made-easy/)
   3. `mkvirtualenv bigdata`
+    1. `mkvirtualenv -p /usr/local/bin/python bigdata` will use the brew installed python
+    2. `mkvirtualenv -p /usr/local/bin/python3 bigdata` will use the brew installed python3
   4. `lssitepackages`
   5. `mkvirtualenv pygames`
   6. `ls $WORKON_HOME`
@@ -50,7 +52,8 @@ You can download git from http://git-scm.com/downloads.
 You can update to the latest rev with `git clone https://github.com/git/git`.
 
 ## Pygame
-How do I get the right version of Python inside the pygames virtualenv?
+When creating the virtualenv, use the -p option to set the correct version of Python.
+
 ```
 Robin:python(0) mikec$ python
 Python 2.7.9 (default, Apr 27 2015, 22:36:23) 
