@@ -14,3 +14,28 @@ http://docs.python-guide.org/en/latest/
   * Make yourself an Admin for the Brew install command
   * This installs pip for you
   * Also use `brew install python3`
+
+## Virtualenv
+[Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
+
+(Skip the Pip part, it's already been installed by Brew.)
+
+VirtualEnv creates a sandbox for each project where you can have a unique set of libraries. Here's a [Primer on virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/). 
+
+In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library/venv.html).
+
+2. Install virtualenv with `sudo pip -U install virtualenv`
+3. Install virtualenvwrapper with `sudo pip install -U virtualenvwrapper`
+  1. cd $HOME
+  2. mkdir .virtualenvs
+4. Add `source /usr/local/bin/virtualenvwrapper.sh` to ~/.bash_rc.
+5. You might want to create a virtualenv for Hadoop and one for Pygame, for example.
+  1. Check out the instructions for [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
+  2. And some [usage tips with autoenv](http://www.sitepoint.com/virtual-environments-python-made-easy/)
+  3. `mkvirtualenv bigdata`
+  4. `lssitepackages`
+  5. `mkvirtualenv pygames`
+  6. `ls $WORKON_HOME`
+  7. `workon bigdata`
+  8. If needed, you can turn it off with `deactivate`.
+  9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
