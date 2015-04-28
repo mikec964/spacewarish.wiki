@@ -59,21 +59,6 @@ When creating the virtualenv, use the -p option to set the correct version of Py
 * pip install -U mercurial
 * sudo pip install hg+http://bitbucket.org/pygame/pygame
 
-```
-Robin:python(0) mikec$ python
-Python 2.7.9 (default, Apr 27 2015, 22:36:23) 
-[GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
-Type "help", "copyright", "credits" or "license" for more information.
->>> import pygame
->>> 
-Robin:python(0) mikec$ workon pygames
-(pygames)Robin:python(0) mikec$ python
-Python 2.7.1 (r271:86832, Jul 31 2011, 19:30:53) 
-[GCC 4.2.1 (Based on Apple Inc. build 5658) (LLVM build 2335.15.00)] on darwin
-Type "help", "copyright", "credits" or "license" for more information.
->>> import pygame
-Traceback (most recent call last):
-  File "<stdin>", line 1, in <module>
-ImportError: No module named pygame
->>> ^D
-```
+* http://florian-berger.de/en/articles/installing-pygame-for-python-3-on-os-x/
+* http://stackoverflow.com/questions/19614518/homebrew-no-formula-for-smpeg
+* https://bitbucket.org/pygame/pygame/issue/82/homebrew-on-leopard-fails-to-install#comment-627494
