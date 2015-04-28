@@ -59,6 +59,69 @@ When creating the virtualenv, use the -p option to set the correct version of Py
 * pip install -U mercurial
 * sudo pip install hg+http://bitbucket.org/pygame/pygame
 
+### Python3
+```
+Robin:python(0) mikec$ which python3
+/usr/local/bin/python3
+Robin:python(0) mikec$ mkvirtualenv -p /usr/local/bin/python3 pygames3
+...
+(pygames3)Robin:python(0) mikec$ which python
+/Users/mikec/.virtualenvs/pygames3/bin/python
+(pygames3)Robin:python(0) mikec$ python
+Python 3.4.3 (default, Apr 27 2015, 23:41:07) 
+[GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pygame
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ImportError: No module named 'pygame'
+>>> 
+(pygames3)Robin:python(0) mikec$ brew install mercurial
+==> Downloading http://mercurial.selenic.com/release/mercurial-3.3.3.tar.gz
+######################################################################## 100.0%
+...
+(pygames3)Robin:python(0) mikec$ brew install git
+==> Downloading https://www.kernel.org/pub/software/scm/git/git-2.3.6.tar.xz
+######################################################################## 100.0%
+...
+(pygames3)Robin:python(0) mikec$ brew list
+cmake		jpeg		mercurial	python		sdl_image	webp
+freetype	libpng		openssl		python3		sdl_mixer	xz
+gdbm		libtiff		pkg-config	readline	sdl_ttf
+git		makedepend	portmidi	sdl		sqlite
+(pygames3)Robin:python(0) mikec$ brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
+Error: No available formula for smpeg 
+...
+(pygames3)Robin:python(0) mikec$ brew tap homebrew/headonly
+==> Tapping Homebrew/headonly
+Cloning into '/usr/local/Library/Taps/homebrew/homebrew-headonly'...
+(pygames3)Robin:python(0) mikec$ brew install --HEAD smpeg
+==> Installing smpeg from homebrew/homebrew-headonly
+...
+(pygames3)Robin:python(0) mikec$ brew install sdl sdl_image sdl_mixer sdl_ttf smpeg portmidi
+Warning: sdl-1.2.15 already installed
+Warning: sdl_image-1.2.12_1 already installed
+Warning: sdl_mixer-1.2.12 already installed
+Warning: sdl_ttf-2.0.11 already installed
+Error: smpeg is a head-only formula
+Install with `brew install --HEAD smpeg`
+(pygames3)Robin:python(0) mikec$ pip install hg+http://bitbucket.org/pygame/pygame
+Collecting hg+http://bitbucket.org/pygame/pygame
+  Cloning hg http://bitbucket.org/pygame/pygame to /var/folders/n9/6b0n40sd55g85vppq4yfyw4c0000gn/T/pip-9bne87qm-build
+Installing collected packages: pygame
+  Running setup.py install for pygame
+Successfully installed pygame-1.9.2a0
+(pygames3)Robin:python(0) mikec$ python
+Python 3.4.3 (default, Apr 27 2015, 23:41:07) 
+[GCC 4.2.1 Compatible Apple LLVM 4.2 (clang-425.0.28)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pygame
+>>> pygame.image.get_extended()
+1
+>>> 
+```
+
+
 * http://florian-berger.de/en/articles/installing-pygame-for-python-3-on-os-x/
 * http://stackoverflow.com/questions/19614518/homebrew-no-formula-for-smpeg
 * https://bitbucket.org/pygame/pygame/issue/82/homebrew-on-leopard-fails-to-install#comment-627494
