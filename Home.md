@@ -4,6 +4,7 @@ Let's start with setting up our programming environment. The major features are:
 * [brew](#brew): installs packages
 * [virtualenv](#virtualenv): manages different groups of python modules
 * [git](#git): version control
+* [python](#python): python tips
 * [pygame](#pygame)
 
 And a good guide to Python:
@@ -50,6 +51,13 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
 You can download git from http://git-scm.com/downloads.
 
 You can update to the latest rev with `git clone https://github.com/git/git`.
+
+## Python
+You can always run programs with `python <program>` or `python3 <program>`. But you can make Python programs executable from the command line with three steps:
+
+* `chmod +x <program>`
+* Make the first lie of the program `#!/usr/bin/env python` for Python2, `#!/usr/bin/env python3` for Python3.
+* Use `./<program>` to run it.
 
 ## Pygame
 When creating the virtualenv, use the -p option to set the correct version of Python.
