@@ -47,6 +47,10 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
   8. If needed, you can turn it off with `deactivate`.
   9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
 
+## Sublime Text 2
+http://dbader.org/blog/setting-up-sublime-text-for-python-development
+
+* Add to .bash_rc: `export GIT_EDITOR="subl --wait --new-window"`
 ## Git
 You can download git from http://git-scm.com/downloads.
 
