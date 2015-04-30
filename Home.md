@@ -3,7 +3,8 @@
 Let's start with setting up our programming environment. The major features are:
 * [brew](#brew): installs packages
 * [virtualenv](#virtualenv): manages different groups of python modules
-* [git](#git): version control
+* [git](#git): version 
+* [sublime text 2](#sublime-text-2): text editor with IDE features
 * [python](#python): python tips
 * [pygame](#pygame)
 
@@ -46,6 +47,9 @@ In Python 3.3, it's being replaced by [venv](https://docs.python.org/3.4/library
   7. `workon bigdata`
   8. If needed, you can turn it off with `deactivate`.
   9. If needed, you can remove a virtualenv with something like `rmvirtualenv pygames`.
+
+## Git
+My [prior notes on Git](https://github.com/mikec964/chelmbigstock/wiki/Learning-Git)
 
 ## Sublime Text 2
 http://dbader.org/blog/setting-up-sublime-text-for-python-development
