@@ -24,7 +24,11 @@ Homebrew is a package manager.
 ## Virtualenv
 [Install Pip, Virtualenv, and Virtualenvwrapper](http://jamie.curle.io/blog/installing-pip-virtualenv-and-virtualenvwrapper-on-os-x/):
 
-(Skip the Pip part, it's already been installed by Brew.)
+(If you have a Mac, skip the Pip part, it's already been installed by Brew.)
+
+### Pip
+  * `sudo apt-get install python-setuptools`
+  * `sudo easy_install pip`
 
 VirtualEnv creates a sandbox for each project where you can have a unique set of libraries. Here's a [Primer on virtualenv](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/). 
 
